@@ -1,0 +1,23 @@
+
+       __________________________________________________
+      |   __  __                  _                      |
+      |  |  \/  | ___  _ __ _ __ | |__   ___ _   _ ___   |
+      |  | |\/| |/ _ \| '__| '_ \| '_ \ / _ \ | | / __|  |
+      |  | |  | | (_) | |  | |_) | | | |  __/ |_| \__ \  |
+      |  |_|  |_|\___/|_|  | .__/|_| |_|\___|\__,_|___/  |
+      |                    |_|                           |
+      |__________________________________________________|
+
+
+  Welcome to Morpheus v1.0.0 (10000)
+  Licensed under the Apache License, Version 2.0. See licence file for details.
+
+  Contributors: Christodoulos Stylianou (cstyl)
+ 
+Multiplying with DiaMatrix: bcsstk04
+x: 132, y: 132
+Time: 0.000024
+Time2: 0.000027
+Multiplying with CsrMatrix: bcsstk04
+Time: 0.000010
+Time2: 0.000012

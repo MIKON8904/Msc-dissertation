@@ -1,0 +1,35 @@
+# Makefile for compiling test.c with Morpheus library
+
+# Compiler
+CXX = icpc
+
+# Compiler flags
+CXXFLAGS = -O3 -march=native -g -I../morpheus-install/include -I../morpheus-install/include/morpheus/core -I../kokkos-install/include -std=c++17 -qopenmp
+
+# Linker flags
+LDFLAGS = -L../morpheus-install/lib64 -L../kokkos-install/lib64 -lmorpheus-core -lkokkoscore -ldl -qopenmp
+# Source files
+SRCS = folder_test_profile.cpp
+
+# Object files
+OBJS = $(SRCS:.cpp=.o)
+
+# Executable name
+EXEC = profiling_program
+
+# Default target
+all: $(EXEC)
+
+# Rule to link the executable
+$(EXEC): $(OBJS)
+	$(CXX) $(OBJS) -o $(EXEC) $(LDFLAGS)
+
+# Rule to compile source files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Clean target
+clean:
+	rm -f $(OBJS) $(EXEC)
+
+.PHONY: all clean

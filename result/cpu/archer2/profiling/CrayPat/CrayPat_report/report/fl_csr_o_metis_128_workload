@@ -1,0 +1,997 @@
+CrayPat/X:  Version 22.12.0 Revision 8379d561d  11/09/22 20:11:43
+
+Number of PEs (MPI ranks):     1
+                           
+Numbers of PEs per Node:       1
+                           
+Numbers of Threads per PE:   128
+                           
+Number of Cores per Socket:   64
+
+Execution start time:  Sat Aug  2 22:39:52 2025
+
+System name and speed:  nid003383  1.999 GHz (nominal)
+
+AMD   Rome                 CPU  Family: 23  Model: 49  Stepping:  0
+
+Core Performance Boost:  128 PEs have CPB capability
+
+
+Current path to data file:
+  /work/m24oc/m24oc/s1923863/MSC/test/SpMV_csr_o_profile+pat+128_metis   (RTS)
+
+
+Notes for table 1:
+
+  This table shows load balance of execution time at the program
+    level, by showing for the whole program the maximum, mean, and
+    minimum rank times, as well as the average time across ranks.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O load_balance_program ...
+
+Table 1:  Load Balance across PEs
+
+  Samp% |    Samp | Thread
+       
+ 100.0% | 1,234.0 | Total
+|-----------------------------
+| 100.0% | 1,234.0 | thread.0
+|  97.6% | 1,204.0 | thread.122
+|  97.5% | 1,203.0 | thread.126
+|  97.4% | 1,202.0 | thread.121
+|  97.4% | 1,202.0 | thread.125
+|  97.3% | 1,201.0 | thread.120
+|  97.3% | 1,201.0 | thread.127
+|  97.2% | 1,200.0 | thread.118
+|  97.2% | 1,200.0 | thread.124
+|  97.2% | 1,199.0 | thread.119
+|  97.1% | 1,198.0 | thread.117
+|  97.1% | 1,198.0 | thread.123
+|  96.9% | 1,196.0 | thread.116
+|  96.8% | 1,195.0 | thread.115
+|  96.8% | 1,194.0 | thread.114
+|  96.7% | 1,193.0 | thread.113
+|  96.6% | 1,192.0 | thread.112
+|  95.9% | 1,184.0 | thread.111
+|  95.9% | 1,183.0 | thread.110
+|  95.8% | 1,182.0 | thread.109
+|  95.7% | 1,181.0 | thread.108
+|  95.6% | 1,180.0 | thread.107
+|  95.5% | 1,179.0 | thread.106
+|  95.5% | 1,178.0 | thread.105
+|  95.4% | 1,177.0 | thread.104
+|  95.3% | 1,176.0 | thread.103
+|  95.1% | 1,174.0 | thread.102
+|  95.1% | 1,173.0 | thread.101
+|  95.0% | 1,172.0 | thread.96
+|  94.9% | 1,171.0 | thread.95
+|  94.7% | 1,169.0 | thread.94
+|  94.7% | 1,168.0 | thread.92
+|  94.6% | 1,167.0 | thread.93
+|  94.3% | 1,164.0 | thread.89
+|  94.2% | 1,163.0 | thread.73
+|  94.2% | 1,163.0 | thread.90
+|  94.0% | 1,160.0 | thread.91
+|  93.7% | 1,156.0 | thread.88
+|  93.6% | 1,155.0 | thread.86
+|  93.5% | 1,154.0 | thread.85
+|  93.4% | 1,152.0 | thread.87
+|  93.3% | 1,151.0 | thread.65
+|  93.3% | 1,151.0 | thread.74
+|  93.3% | 1,151.0 | thread.84
+|  93.2% | 1,150.0 | thread.75
+|  93.2% | 1,150.0 | thread.77
+|  93.1% | 1,149.0 | thread.76
+|  93.0% | 1,148.0 | thread.72
+|  93.0% | 1,148.0 | thread.78
+|  92.9% | 1,146.0 | thread.79
+|  92.4% | 1,140.0 | thread.80
+|  92.3% | 1,139.0 | thread.82
+|  92.2% | 1,138.0 | thread.83
+|  92.1% | 1,136.0 | thread.81
+|  92.0% | 1,135.0 | thread.99
+|  91.9% | 1,134.0 | thread.97
+|  91.8% | 1,133.0 | thread.100
+|  91.7% | 1,132.0 | thread.98
+|  91.6% | 1,130.0 | thread.66
+|  91.5% | 1,129.0 | thread.64
+|  91.4% | 1,128.0 | thread.67
+|  91.3% | 1,127.0 | thread.62
+|  91.2% | 1,125.0 | thread.61
+|  91.1% | 1,124.0 | thread.63
+|  91.0% | 1,123.0 | thread.60
+|  90.7% | 1,119.0 | thread.43
+|  90.4% | 1,116.0 | thread.42
+|  90.2% | 1,113.0 | thread.69
+|  90.1% | 1,112.0 | thread.70
+|  90.0% | 1,111.0 | thread.68
+|  90.0% | 1,110.0 | thread.71
+|  89.9% | 1,109.0 | thread.59
+|  89.7% | 1,107.0 | thread.56
+|  89.6% | 1,106.0 | thread.58
+|  89.5% | 1,105.0 | thread.57
+|  89.5% | 1,104.0 | thread.52
+|  89.4% | 1,103.0 | thread.20
+|  89.4% | 1,103.0 | thread.53
+|  89.3% | 1,102.0 | thread.47
+|  89.2% | 1,101.0 | thread.45
+|  89.2% | 1,101.0 | thread.54
+|  89.1% | 1,100.0 | thread.46
+|  89.1% | 1,100.0 | thread.55
+|  89.1% | 1,099.0 | thread.44
+|  89.1% | 1,099.0 | thread.51
+|  89.0% | 1,098.0 | thread.50
+|  88.9% | 1,097.0 | thread.23
+|  88.9% | 1,097.0 | thread.48
+|  88.8% | 1,096.0 | thread.49
+|  88.5% | 1,092.0 | thread.38
+|  88.4% | 1,091.0 | thread.37
+|  88.2% | 1,089.0 | thread.36
+|  88.2% | 1,089.0 | thread.40
+|  88.2% | 1,088.0 | thread.35
+|  88.2% | 1,088.0 | thread.39
+|  88.1% | 1,087.0 | thread.33
+|  88.0% | 1,086.0 | thread.34
+|  88.0% | 1,086.0 | thread.41
+|  87.9% | 1,085.0 | thread.32
+|  87.7% | 1,082.0 | thread.13
+|  87.4% | 1,079.0 | thread.5
+|  87.4% | 1,078.0 | thread.26
+|  87.3% | 1,077.0 | thread.27
+|  87.2% | 1,076.0 | thread.25
+|  87.2% | 1,076.0 | thread.31
+|  87.1% | 1,075.0 | thread.4
+|  87.1% | 1,075.0 | thread.24
+|  87.1% | 1,075.0 | thread.30
+|  87.0% | 1,074.0 | thread.29
+|  87.0% | 1,073.0 | thread.28
+|  86.8% | 1,071.0 | thread.3
+|  86.5% | 1,067.0 | thread.17
+|  86.4% | 1,066.0 | thread.14
+|  86.4% | 1,066.0 | thread.22
+|  86.2% | 1,064.0 | thread.2
+|  86.2% | 1,064.0 | thread.12
+|  86.2% | 1,064.0 | thread.21
+|  86.1% | 1,063.0 | thread.1
+|  86.1% | 1,063.0 | thread.15
+|  86.1% | 1,062.0 | thread.18
+|  86.1% | 1,062.0 | thread.19
+|  85.9% | 1,060.0 | thread.10
+|  85.9% | 1,060.0 | thread.16
+|  85.8% | 1,059.0 | thread.9
+|  85.8% | 1,059.0 | thread.11
+|  85.7% | 1,057.0 | thread.8
+|  85.6% | 1,056.0 | thread.7
+|  85.4% | 1,054.0 | thread.6
+|=============================
+
+Notes for table 2:
+
+  This table shows load balance of exclusive time at the function
+    group level, by showing for each group the maximum, mean, and
+    minimum rank times, as well as the average time across ranks.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O load_balance_group ...
+
+Table 2:  Load Balance across PEs by FunctionGroup
+
+  Samp% |    Samp | Group
+        |         |  Thread
+       
+ 100.0% | 1,234.0 | Total
+|-----------------------------
+|  60.5% |   747.0 | ETC
+||----------------------------
+||  66.9% |   825.0 | thread.122
+||  66.1% |   816.0 | thread.105
+||  65.8% |   812.0 | thread.92
+||  65.8% |   812.0 | thread.119
+||  65.7% |   811.0 | thread.117
+||  65.4% |   807.0 | thread.101
+||  65.0% |   802.0 | thread.102
+||  64.9% |   801.0 | thread.107
+||  64.8% |   800.0 | thread.114
+||  64.5% |   796.0 | thread.111
+||  64.2% |   792.0 | thread.109
+||  64.1% |   791.0 | thread.108
+||  64.1% |   791.0 | thread.127
+||  63.9% |   788.0 | thread.90
+||  63.7% |   786.0 | thread.103
+||  63.7% |   786.0 | thread.121
+||  63.6% |   785.0 | thread.118
+||  63.5% |   783.0 | thread.123
+||  63.4% |   782.0 | thread.73
+||  63.4% |   782.0 | thread.116
+||  63.3% |   781.0 | thread.91
+||  63.1% |   779.0 | thread.81
+||  63.1% |   779.0 | thread.110
+||  63.0% |   777.0 | thread.106
+||  63.0% |   777.0 | thread.124
+||  62.9% |   776.0 | thread.77
+||  62.9% |   776.0 | thread.115
+||  62.8% |   775.0 | thread.95
+||  62.6% |   772.0 | thread.94
+||  62.6% |   772.0 | thread.126
+||  62.5% |   771.0 | thread.43
+||  62.5% |   771.0 | thread.82
+||  62.1% |   766.0 | thread.76
+||  62.0% |   765.0 | thread.125
+||  61.9% |   764.0 | thread.85
+||  61.8% |   763.0 | thread.112
+||  61.8% |   762.0 | thread.104
+||  61.6% |   760.0 | thread.83
+||  61.6% |   760.0 | thread.87
+||  61.3% |   757.0 | thread.113
+||  61.3% |   756.0 | thread.74
+||  61.3% |   756.0 | thread.93
+||  61.2% |   755.0 | thread.89
+||  61.1% |   754.0 | thread.80
+||  61.1% |   754.0 | thread.120
+||  61.0% |   753.0 | thread.96
+||  60.5% |   747.0 | thread.0
+||  60.1% |   742.0 | thread.42
+||  60.0% |   740.0 | thread.86
+||  59.9% |   739.0 | thread.88
+||  59.9% |   739.0 | thread.97
+||  59.8% |   738.0 | thread.64
+||  59.7% |   737.0 | thread.75
+||  59.6% |   736.0 | thread.84
+||  59.6% |   735.0 | thread.79
+||  59.4% |   733.0 | thread.63
+||  59.4% |   733.0 | thread.66
+||  59.3% |   732.0 | thread.62
+||  59.2% |   730.0 | thread.100
+||  58.8% |   725.0 | thread.38
+||  58.5% |   722.0 | thread.65
+||  58.2% |   718.0 | thread.37
+||  58.0% |   716.0 | thread.41
+||  57.9% |   715.0 | thread.40
+||  57.8% |   713.0 | thread.70
+||  57.7% |   712.0 | thread.53
+||  57.7% |   712.0 | thread.54
+||  57.5% |   710.0 | thread.61
+||  57.5% |   710.0 | thread.67
+||  57.4% |   708.0 | thread.68
+||  57.1% |   705.0 | thread.45
+||  57.1% |   705.0 | thread.78
+||  57.1% |   704.0 | thread.34
+||  56.9% |   702.0 | thread.3
+||  56.7% |   700.0 | thread.33
+||  56.6% |   699.0 | thread.50
+||  56.6% |   698.0 | thread.52
+||  56.4% |   696.0 | thread.59
+||  56.4% |   696.0 | thread.60
+||  56.2% |   693.0 | thread.57
+||  56.0% |   691.0 | thread.46
+||  55.9% |   690.0 | thread.49
+||  55.8% |   689.0 | thread.72
+||  55.8% |   689.0 | thread.99
+||  55.8% |   688.0 | thread.98
+||  55.7% |   687.0 | thread.31
+||  55.7% |   687.0 | thread.44
+||  55.6% |   686.0 | thread.39
+||  55.4% |   684.0 | thread.26
+||  55.2% |   681.0 | thread.2
+||  55.1% |   680.0 | thread.5
+||  55.1% |   680.0 | thread.27
+||  55.1% |   680.0 | thread.58
+||  55.0% |   679.0 | thread.69
+||  54.9% |   678.0 | thread.9
+||  54.9% |   678.0 | thread.20
+||  54.9% |   678.0 | thread.48
+||  54.9% |   677.0 | thread.32
+||  54.7% |   675.0 | thread.36
+||  54.5% |   673.0 | thread.14
+||  54.5% |   673.0 | thread.23
+||  54.4% |   671.0 | thread.55
+||  54.3% |   670.0 | thread.21
+||  54.3% |   670.0 | thread.30
+||  54.2% |   669.0 | thread.35
+||  54.2% |   669.0 | thread.51
+||  53.9% |   665.0 | thread.56
+||  53.7% |   663.0 | thread.29
+||  53.6% |   662.0 | thread.11
+||  53.5% |   660.0 | thread.12
+||  53.5% |   660.0 | thread.24
+||  53.4% |   659.0 | thread.71
+||  53.2% |   656.0 | thread.17
+||  53.0% |   654.0 | thread.47
+||  52.9% |   653.0 | thread.25
+||  52.8% |   652.0 | thread.28
+||  52.8% |   651.0 | thread.6
+||  52.8% |   651.0 | thread.10
+||  52.7% |   650.0 | thread.13
+||  52.6% |   649.0 | thread.18
+||  52.5% |   648.0 | thread.1
+||  52.1% |   643.0 | thread.19
+||  51.7% |   638.0 | thread.16
+||  51.4% |   634.0 | thread.15
+||  51.1% |   631.0 | thread.22
+||  50.9% |   628.0 | thread.4
+||  50.3% |   621.0 | thread.8
+||  49.1% |   606.0 | thread.7
+||============================
+|  38.5% |   475.0 | USER
+||----------------------------
+||  38.5% |   475.0 | thread.0
+||  37.1% |   458.0 | thread.72
+||  36.5% |   451.0 | thread.71
+||  36.5% |   450.0 | thread.7
+||  36.3% |   448.0 | thread.47
+||  36.2% |   447.0 | thread.4
+||  36.2% |   447.0 | thread.120
+||  36.1% |   446.0 | thread.99
+||  36.0% |   444.0 | thread.98
+||  35.9% |   443.0 | thread.78
+||  35.8% |   442.0 | thread.56
+||  35.4% |   437.0 | thread.125
+||  35.3% |   436.0 | thread.113
+||  35.3% |   435.0 | thread.8
+||  35.3% |   435.0 | thread.22
+||  35.2% |   434.0 | thread.69
+||  35.0% |   432.0 | thread.13
+||  34.9% |   431.0 | thread.126
+||  34.8% |   430.0 | thread.51
+||  34.8% |   429.0 | thread.15
+||  34.8% |   429.0 | thread.55
+||  34.8% |   429.0 | thread.65
+||  34.7% |   428.0 | thread.112
+||  34.6% |   427.0 | thread.60
+||  34.5% |   426.0 | thread.58
+||  34.4% |   425.0 | thread.20
+||  34.4% |   424.0 | thread.23
+||  34.3% |   423.0 | thread.25
+||  34.3% |   423.0 | thread.124
+||  34.1% |   421.0 | thread.16
+||  34.1% |   421.0 | thread.28
+||  34.0% |   419.0 | thread.19
+||  34.0% |   419.0 | thread.35
+||  34.0% |   419.0 | thread.48
+||  34.0% |   419.0 | thread.96
+||  34.0% |   419.0 | thread.115
+||  33.9% |   418.0 | thread.67
+||  33.8% |   417.0 | thread.88
+||  33.7% |   416.0 | thread.121
+||  33.6% |   415.0 | thread.1
+||  33.6% |   415.0 | thread.24
+||  33.6% |   415.0 | thread.61
+||  33.6% |   415.0 | thread.84
+||  33.6% |   415.0 | thread.86
+||  33.6% |   415.0 | thread.104
+||  33.6% |   415.0 | thread.118
+||  33.6% |   415.0 | thread.123
+||  33.5% |   414.0 | thread.36
+||  33.5% |   414.0 | thread.116
+||  33.5% |   413.0 | thread.59
+||  33.5% |   413.0 | thread.75
+||  33.4% |   412.0 | thread.18
+||  33.4% |   412.0 | thread.44
+||  33.4% |   412.0 | thread.57
+||  33.3% |   411.0 | thread.17
+||  33.3% |   411.0 | thread.29
+||  33.3% |   411.0 | thread.79
+||  33.3% |   411.0 | thread.93
+||  33.2% |   410.0 | thread.127
+||  33.1% |   409.0 | thread.46
+||  33.1% |   409.0 | thread.89
+||  33.1% |   408.0 | thread.10
+||  33.1% |   408.0 | thread.32
+||  32.9% |   406.0 | thread.49
+||  32.9% |   406.0 | thread.52
+||  32.8% |   405.0 | thread.30
+||  32.7% |   404.0 | thread.12
+||  32.7% |   404.0 | thread.110
+||  32.7% |   403.0 | thread.6
+||  32.7% |   403.0 | thread.68
+||  32.7% |   403.0 | thread.100
+||  32.6% |   402.0 | thread.39
+||  32.6% |   402.0 | thread.106
+||  32.3% |   399.0 | thread.5
+||  32.3% |   399.0 | thread.50
+||  32.3% |   399.0 | thread.70
+||  32.2% |   397.0 | thread.27
+||  32.2% |   397.0 | thread.66
+||  32.2% |   397.0 | thread.94
+||  32.1% |   396.0 | thread.11
+||  32.1% |   396.0 | thread.45
+||  32.1% |   396.0 | thread.95
+||  32.0% |   395.0 | thread.62
+||  32.0% |   395.0 | thread.97
+||  31.9% |   394.0 | thread.21
+||  31.9% |   394.0 | thread.26
+||  31.9% |   394.0 | thread.74
+||  31.9% |   394.0 | thread.114
+||  31.8% |   393.0 | thread.14
+||  31.8% |   392.0 | thread.87
+||  31.7% |   391.0 | thread.53
+||  31.7% |   391.0 | thread.63
+||  31.7% |   391.0 | thread.64
+||  31.6% |   390.0 | thread.85
+||  31.6% |   390.0 | thread.103
+||  31.6% |   390.0 | thread.108
+||  31.6% |   390.0 | thread.109
+||  31.5% |   389.0 | thread.31
+||  31.5% |   389.0 | thread.54
+||  31.4% |   388.0 | thread.111
+||  31.4% |   387.0 | thread.33
+||  31.4% |   387.0 | thread.117
+||  31.4% |   387.0 | thread.119
+||  31.3% |   386.0 | thread.80
+||  31.0% |   383.0 | thread.2
+||  31.0% |   383.0 | thread.76
+||  31.0% |   382.0 | thread.34
+||  30.8% |   380.0 | thread.9
+||  30.8% |   380.0 | thread.73
+||  30.7% |   379.0 | thread.91
+||  30.7% |   379.0 | thread.107
+||  30.7% |   379.0 | thread.122
+||  30.6% |   378.0 | thread.83
+||  30.4% |   375.0 | thread.90
+||  30.3% |   374.0 | thread.40
+||  30.3% |   374.0 | thread.42
+||  30.3% |   374.0 | thread.77
+||  30.2% |   373.0 | thread.37
+||  30.1% |   372.0 | thread.102
+||  30.0% |   370.0 | thread.41
+||  29.9% |   369.0 | thread.3
+||  29.8% |   368.0 | thread.82
+||  29.7% |   367.0 | thread.38
+||  29.7% |   366.0 | thread.101
+||  29.3% |   362.0 | thread.105
+||  28.9% |   357.0 | thread.81
+||  28.8% |   356.0 | thread.92
+||  28.2% |   348.0 | thread.43
+|=============================
+
+Notes for table 3:
+
+  This table shows load balance of exclusive time at the function
+    level, by showing for each function the maximum, mean, and minimum
+    rank times, as well as the average time across ranks.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O load_balance_function ...
+
+Table 3:  Load Balance across PEs by Function
+
+  Samp% |    Samp | Group
+        |         |  Function
+        |         |   Thread
+       
+ 100.0% | 1,234.0 | Total
+|---------------------------------------------------------
+|  60.5% |   747.0 | ETC
+||--------------------------------------------------------
+||  27.6% |   340.0 | GOMP_parallel
+3|        |         |  thread.0
+||  11.9% |   147.0 | __pthread_clockjoin_ex
+3|        |         |  thread.0
+||   4.4% |    54.0 | gomp_team_barrier_wait_end
+|||-------------------------------------------------------
+3||  10.9% |   134.0 | thread.43
+3||  10.5% |   130.0 | thread.40
+3||  10.5% |   129.0 | thread.92
+3||  10.1% |   125.0 | thread.3
+3||  10.1% |   125.0 | thread.38
+3||  10.0% |   124.0 | thread.77
+3||   9.4% |   116.0 | thread.101
+3||   9.1% |   112.0 | thread.27
+3||   9.0% |   111.0 | thread.102
+3||   8.9% |   110.0 | thread.105
+3||   8.6% |   106.0 | thread.53
+3||   8.5% |   105.0 | thread.24
+3||   8.4% |   104.0 | thread.42
+3||   8.4% |   104.0 | thread.90
+3||   8.4% |   104.0 | thread.100
+3||   8.3% |   103.0 | thread.46
+3||   8.2% |   101.0 | thread.21
+3||   8.2% |   101.0 | thread.54
+3||   8.1% |   100.0 | thread.34
+3||   7.9% |    97.0 | thread.12
+3||   7.8% |    96.0 | thread.26
+3||   7.8% |    96.0 | thread.81
+3||   7.8% |    96.0 | thread.85
+3||   7.8% |    96.0 | thread.94
+3||   7.8% |    96.0 | thread.122
+3||   7.6% |    94.0 | thread.2
+3||   7.5% |    93.0 | thread.63
+3||   7.5% |    92.0 | thread.83
+3||   7.4% |    91.0 | thread.30
+3||   7.4% |    91.0 | thread.31
+3||   7.3% |    90.0 | thread.86
+3||   7.2% |    89.0 | thread.97
+3||   7.1% |    87.0 | thread.15
+3||   7.1% |    87.0 | thread.87
+3||   7.1% |    87.0 | thread.111
+3||   7.0% |    86.0 | thread.14
+3||   7.0% |    86.0 | thread.106
+3||   7.0% |    86.0 | thread.110
+3||   6.9% |    85.0 | thread.107
+3||   6.9% |    85.0 | thread.109
+3||   6.8% |    84.0 | thread.9
+3||   6.6% |    82.0 | thread.62
+3||   6.5% |    80.0 | thread.1
+3||   6.4% |    79.0 | thread.73
+3||   6.3% |    78.0 | thread.91
+3||   6.1% |    75.0 | thread.64
+3||   6.1% |    75.0 | thread.67
+3||   6.1% |    75.0 | thread.82
+3||   6.0% |    74.0 | thread.44
+3||   6.0% |    74.0 | thread.65
+3||   5.9% |    73.0 | thread.48
+3||   5.9% |    73.0 | thread.59
+3||   5.9% |    73.0 | thread.61
+3||   5.8% |    72.0 | thread.10
+3||   5.8% |    72.0 | thread.13
+3||   5.8% |    72.0 | thread.41
+3||   5.8% |    72.0 | thread.115
+3||   5.8% |    71.0 | thread.25
+3||   5.8% |    71.0 | thread.37
+3||   5.8% |    71.0 | thread.52
+3||   5.6% |    69.0 | thread.104
+3||   5.5% |    68.0 | thread.18
+3||   5.4% |    67.0 | thread.29
+3||   5.4% |    67.0 | thread.36
+3||   5.3% |    66.0 | thread.76
+3||   5.3% |    66.0 | thread.103
+3||   5.3% |    65.0 | thread.89
+3||   5.3% |    65.0 | thread.96
+3||   5.3% |    65.0 | thread.127
+3||   5.2% |    64.0 | thread.47
+3||   5.2% |    64.0 | thread.50
+3||   5.1% |    63.0 | thread.68
+3||   5.1% |    63.0 | thread.108
+3||   5.0% |    62.0 | thread.11
+3||   5.0% |    62.0 | thread.45
+3||   5.0% |    62.0 | thread.66
+3||   5.0% |    62.0 | thread.74
+3||   4.9% |    61.0 | thread.16
+3||   4.9% |    60.0 | thread.55
+3||   4.8% |    59.0 | thread.35
+3||   4.8% |    59.0 | thread.51
+3||   4.8% |    59.0 | thread.58
+3||   4.8% |    59.0 | thread.70
+3||   4.8% |    59.0 | thread.88
+3||   4.8% |    59.0 | thread.99
+3||   4.7% |    58.0 | thread.57
+3||   4.6% |    57.0 | thread.80
+3||   4.6% |    57.0 | thread.114
+3||   4.5% |    56.0 | thread.33
+3||   4.5% |    56.0 | thread.39
+3||   4.5% |    56.0 | thread.79
+3||   4.5% |    56.0 | thread.117
+3||   4.5% |    55.0 | thread.23
+3||   4.4% |    54.0 | thread.0
+3||   4.4% |    54.0 | thread.19
+3||   4.4% |    54.0 | thread.69
+3||   4.4% |    54.0 | thread.75
+3||   4.4% |    54.0 | thread.84
+3||   4.3% |    53.0 | thread.6
+3||   4.3% |    53.0 | thread.28
+3||   4.3% |    53.0 | thread.113
+3||   4.1% |    50.0 | thread.49
+3||   4.1% |    50.0 | thread.121
+3||   4.0% |    49.0 | thread.119
+3||   3.9% |    48.0 | thread.93
+3||   3.9% |    48.0 | thread.112
+3||   3.8% |    47.0 | thread.8
+3||   3.8% |    47.0 | thread.17
+3||   3.7% |    46.0 | thread.5
+3||   3.7% |    46.0 | thread.32
+3||   3.7% |    46.0 | thread.56
+3||   3.7% |    46.0 | thread.60
+3||   3.6% |    44.0 | thread.7
+3||   3.5% |    43.0 | thread.20
+3||   3.4% |    42.0 | thread.22
+3||   3.4% |    42.0 | thread.95
+3||   3.4% |    42.0 | thread.98
+3||   3.4% |    42.0 | thread.126
+3||   3.3% |    41.0 | thread.4
+3||   3.3% |    41.0 | thread.78
+3||   3.3% |    41.0 | thread.124
+3||   3.2% |    40.0 | thread.125
+3||   3.1% |    38.0 | thread.116
+3||   2.6% |    32.0 | thread.118
+3||   2.6% |    32.0 | thread.120
+3||   2.4% |    30.0 | thread.72
+3||   2.4% |    29.0 | thread.123
+3||   1.9% |    24.0 | thread.71
+|||=======================================================
+||   3.6% |    45.0 | std::num_get<>::_M_extract_int<>
+3|        |         |  thread.0
+||   2.7% |    33.0 | gomp_team_barrier_wait_final
+|||-------------------------------------------------------
+3||   4.2% |    52.0 | thread.95
+3||   4.1% |    51.0 | thread.10
+3||   4.1% |    50.0 | thread.115
+3||   3.9% |    48.0 | thread.118
+3||   3.9% |    48.0 | thread.119
+3||   3.6% |    45.0 | thread.23
+3||   3.6% |    45.0 | thread.121
+3||   3.6% |    44.0 | thread.20
+3||   3.6% |    44.0 | thread.36
+3||   3.6% |    44.0 | thread.117
+3||   3.5% |    43.0 | thread.5
+3||   3.5% |    43.0 | thread.6
+3||   3.4% |    42.0 | thread.70
+3||   3.3% |    41.0 | thread.96
+3||   3.3% |    41.0 | thread.123
+3||   3.1% |    38.0 | thread.68
+3||   3.1% |    38.0 | thread.84
+3||   3.0% |    37.0 | thread.73
+3||   2.9% |    36.0 | thread.28
+3||   2.9% |    36.0 | thread.76
+3||   2.8% |    35.0 | thread.22
+3||   2.8% |    35.0 | thread.37
+3||   2.8% |    35.0 | thread.45
+3||   2.8% |    35.0 | thread.66
+3||   2.8% |    35.0 | thread.116
+3||   2.8% |    34.0 | thread.48
+3||   2.8% |    34.0 | thread.93
+3||   2.7% |    33.0 | thread.0
+3||   2.7% |    33.0 | thread.18
+3||   2.7% |    33.0 | thread.35
+3||   2.7% |    33.0 | thread.103
+3||   2.6% |    32.0 | thread.7
+3||   2.6% |    32.0 | thread.74
+3||   2.6% |    32.0 | thread.113
+3||   2.6% |    32.0 | thread.114
+3||   2.6% |    32.0 | thread.127
+3||   2.5% |    31.0 | thread.98
+3||   2.5% |    31.0 | thread.125
+3||   2.4% |    30.0 | thread.9
+3||   2.4% |    30.0 | thread.41
+3||   2.4% |    30.0 | thread.50
+3||   2.4% |    30.0 | thread.64
+3||   2.4% |    30.0 | thread.124
+3||   2.4% |    29.0 | thread.29
+3||   2.4% |    29.0 | thread.44
+3||   2.4% |    29.0 | thread.49
+3||   2.4% |    29.0 | thread.60
+3||   2.4% |    29.0 | thread.80
+3||   2.4% |    29.0 | thread.89
+3||   2.4% |    29.0 | thread.99
+3||   2.3% |    28.0 | thread.52
+3||   2.3% |    28.0 | thread.71
+3||   2.3% |    28.0 | thread.91
+3||   2.2% |    27.0 | thread.19
+3||   2.2% |    27.0 | thread.31
+3||   2.2% |    27.0 | thread.55
+3||   2.2% |    27.0 | thread.58
+3||   2.2% |    27.0 | thread.59
+3||   2.2% |    27.0 | thread.65
+3||   2.2% |    27.0 | thread.104
+3||   2.2% |    27.0 | thread.112
+3||   2.1% |    26.0 | thread.1
+3||   2.1% |    26.0 | thread.33
+3||   2.1% |    26.0 | thread.78
+3||   2.1% |    26.0 | thread.88
+3||   2.1% |    26.0 | thread.107
+3||   2.1% |    26.0 | thread.108
+3||   2.0% |    25.0 | thread.16
+3||   2.0% |    25.0 | thread.21
+3||   2.0% |    25.0 | thread.47
+3||   2.0% |    25.0 | thread.110
+3||   2.0% |    25.0 | thread.120
+3||   2.0% |    25.0 | thread.122
+3||   1.9% |    24.0 | thread.4
+3||   1.9% |    24.0 | thread.8
+3||   1.9% |    24.0 | thread.25
+3||   1.9% |    24.0 | thread.62
+3||   1.9% |    24.0 | thread.69
+3||   1.9% |    23.0 | thread.11
+3||   1.9% |    23.0 | thread.39
+3||   1.9% |    23.0 | thread.75
+3||   1.9% |    23.0 | thread.81
+3||   1.9% |    23.0 | thread.106
+3||   1.8% |    22.0 | thread.14
+3||   1.8% |    22.0 | thread.17
+3||   1.8% |    22.0 | thread.57
+3||   1.8% |    22.0 | thread.72
+3||   1.8% |    22.0 | thread.126
+3||   1.7% |    21.0 | thread.51
+3||   1.7% |    21.0 | thread.63
+3||   1.7% |    21.0 | thread.67
+3||   1.7% |    21.0 | thread.90
+3||   1.7% |    21.0 | thread.111
+3||   1.6% |    20.0 | thread.24
+3||   1.6% |    20.0 | thread.32
+3||   1.6% |    20.0 | thread.61
+3||   1.6% |    20.0 | thread.79
+3||   1.5% |    19.0 | thread.15
+3||   1.5% |    19.0 | thread.30
+3||   1.5% |    19.0 | thread.56
+3||   1.5% |    19.0 | thread.85
+3||   1.5% |    18.0 | thread.12
+3||   1.5% |    18.0 | thread.26
+3||   1.5% |    18.0 | thread.82
+3||   1.4% |    17.0 | thread.13
+3||   1.4% |    17.0 | thread.54
+3||   1.3% |    16.0 | thread.2
+3||   1.2% |    15.0 | thread.46
+3||   1.2% |    15.0 | thread.83
+3||   1.2% |    15.0 | thread.87
+3||   1.2% |    15.0 | thread.97
+3||   1.2% |    15.0 | thread.100
+3||   1.0% |    12.0 | thread.86
+3||   1.0% |    12.0 | thread.109
+3||   0.8% |    10.0 | thread.53
+3||   0.7% |     9.0 | thread.34
+3||   0.6% |     8.0 | thread.42
+3||   0.6% |     7.0 | thread.27
+3||   0.6% |     7.0 | thread.102
+3||   0.6% |     7.0 | thread.105
+3||   0.4% |     5.0 | thread.101
+3||   0.3% |     4.0 | thread.3
+3||   0.3% |     4.0 | thread.38
+3||   0.3% |     4.0 | thread.77
+3||   0.2% |     3.0 | thread.43
+3||   0.2% |     3.0 | thread.92
+3||   0.2% |     3.0 | thread.94
+3||   0.2% |     2.0 | thread.40
+|||=======================================================
+||   2.0% |    25.0 | ____strtod_l_internal
+3|        |         |  thread.0
+||   1.9% |    24.0 | std::istream::_M_extract<>
+3|        |         |  thread.0
+||   1.5% |    18.0 | std::num_get<>::_M_extract_float
+3|        |         |  thread.0
+||========================================================
+|  38.5% |   475.0 | USER
+||--------------------------------------------------------
+||  35.7% |   440.0 | Morpheus::Impl::multiply<>
+|||-------------------------------------------------------
+3||  37.1% |   458.0 | thread.72
+3||  36.5% |   451.0 | thread.71
+3||  36.5% |   450.0 | thread.7
+3||  36.3% |   448.0 | thread.47
+3||  36.2% |   447.0 | thread.4
+3||  36.2% |   447.0 | thread.120
+3||  36.1% |   445.0 | thread.99
+3||  35.9% |   443.0 | thread.78
+3||  35.9% |   443.0 | thread.98
+3||  35.8% |   442.0 | thread.56
+3||  35.7% |   440.0 | thread.0
+3||  35.4% |   437.0 | thread.125
+3||  35.3% |   436.0 | thread.113
+3||  35.3% |   435.0 | thread.22
+3||  35.2% |   434.0 | thread.8
+3||  35.2% |   434.0 | thread.69
+3||  35.0% |   432.0 | thread.13
+3||  34.9% |   431.0 | thread.126
+3||  34.8% |   430.0 | thread.51
+3||  34.8% |   429.0 | thread.15
+3||  34.8% |   429.0 | thread.55
+3||  34.7% |   428.0 | thread.112
+3||  34.6% |   427.0 | thread.65
+3||  34.5% |   426.0 | thread.58
+3||  34.5% |   426.0 | thread.60
+3||  34.4% |   425.0 | thread.20
+3||  34.4% |   424.0 | thread.23
+3||  34.3% |   423.0 | thread.124
+3||  34.2% |   422.0 | thread.25
+3||  34.1% |   421.0 | thread.16
+3||  34.0% |   420.0 | thread.28
+3||  34.0% |   419.0 | thread.35
+3||  34.0% |   419.0 | thread.96
+3||  34.0% |   419.0 | thread.115
+3||  33.9% |   418.0 | thread.19
+3||  33.9% |   418.0 | thread.48
+3||  33.8% |   417.0 | thread.67
+3||  33.8% |   417.0 | thread.88
+3||  33.7% |   416.0 | thread.121
+3||  33.6% |   415.0 | thread.1
+3||  33.6% |   415.0 | thread.24
+3||  33.6% |   415.0 | thread.84
+3||  33.6% |   415.0 | thread.86
+3||  33.6% |   415.0 | thread.104
+3||  33.6% |   415.0 | thread.118
+3||  33.6% |   415.0 | thread.123
+3||  33.5% |   414.0 | thread.36
+3||  33.5% |   414.0 | thread.61
+3||  33.5% |   414.0 | thread.116
+3||  33.5% |   413.0 | thread.59
+3||  33.5% |   413.0 | thread.75
+3||  33.4% |   412.0 | thread.44
+3||  33.4% |   412.0 | thread.57
+3||  33.3% |   411.0 | thread.17
+3||  33.3% |   411.0 | thread.18
+3||  33.3% |   411.0 | thread.29
+3||  33.3% |   411.0 | thread.79
+3||  33.3% |   411.0 | thread.93
+3||  33.2% |   410.0 | thread.127
+3||  33.1% |   409.0 | thread.46
+3||  33.1% |   408.0 | thread.10
+3||  33.1% |   408.0 | thread.32
+3||  33.1% |   408.0 | thread.89
+3||  32.9% |   406.0 | thread.49
+3||  32.9% |   406.0 | thread.52
+3||  32.7% |   404.0 | thread.12
+3||  32.7% |   404.0 | thread.30
+3||  32.7% |   404.0 | thread.110
+3||  32.7% |   403.0 | thread.6
+3||  32.7% |   403.0 | thread.68
+3||  32.6% |   402.0 | thread.39
+3||  32.6% |   402.0 | thread.100
+3||  32.6% |   402.0 | thread.106
+3||  32.3% |   399.0 | thread.5
+3||  32.3% |   399.0 | thread.50
+3||  32.3% |   399.0 | thread.70
+3||  32.2% |   397.0 | thread.66
+3||  32.2% |   397.0 | thread.94
+3||  32.1% |   396.0 | thread.27
+3||  32.1% |   396.0 | thread.45
+3||  32.1% |   396.0 | thread.95
+3||  31.9% |   394.0 | thread.11
+3||  31.9% |   394.0 | thread.21
+3||  31.9% |   394.0 | thread.26
+3||  31.9% |   394.0 | thread.62
+3||  31.9% |   394.0 | thread.74
+3||  31.9% |   394.0 | thread.97
+3||  31.9% |   394.0 | thread.114
+3||  31.8% |   393.0 | thread.14
+3||  31.8% |   392.0 | thread.87
+3||  31.7% |   391.0 | thread.53
+3||  31.7% |   391.0 | thread.64
+3||  31.6% |   390.0 | thread.85
+3||  31.6% |   390.0 | thread.108
+3||  31.6% |   390.0 | thread.109
+3||  31.5% |   389.0 | thread.31
+3||  31.5% |   389.0 | thread.54
+3||  31.5% |   389.0 | thread.63
+3||  31.5% |   389.0 | thread.103
+3||  31.4% |   388.0 | thread.111
+3||  31.4% |   387.0 | thread.33
+3||  31.4% |   387.0 | thread.117
+3||  31.4% |   387.0 | thread.119
+3||  31.3% |   386.0 | thread.80
+3||  31.0% |   383.0 | thread.2
+3||  31.0% |   383.0 | thread.76
+3||  31.0% |   382.0 | thread.34
+3||  30.8% |   380.0 | thread.9
+3||  30.8% |   380.0 | thread.73
+3||  30.7% |   379.0 | thread.91
+3||  30.7% |   379.0 | thread.107
+3||  30.7% |   379.0 | thread.122
+3||  30.6% |   378.0 | thread.83
+3||  30.3% |   374.0 | thread.42
+3||  30.3% |   374.0 | thread.77
+3||  30.3% |   374.0 | thread.90
+3||  30.2% |   373.0 | thread.37
+3||  30.2% |   373.0 | thread.40
+3||  30.1% |   371.0 | thread.102
+3||  30.0% |   370.0 | thread.41
+3||  29.9% |   369.0 | thread.3
+3||  29.8% |   368.0 | thread.82
+3||  29.7% |   366.0 | thread.38
+3||  29.7% |   366.0 | thread.101
+3||  29.3% |   362.0 | thread.105
+3||  28.9% |   357.0 | thread.81
+3||  28.8% |   356.0 | thread.92
+3||  28.2% |   348.0 | thread.43
+|||=======================================================
+||   1.1% |    13.0 | Morpheus::Impl::counting_sort_by_key<>
+3|        |         |  thread.0
+|=========================================================
+
+========================  Additional details  ========================
+
+
+
+General table notes:
+
+    The default notes for a table are based on the default definition of
+    the table, and do not account for the effects of command-line options
+    that may modify the content of the table.
+    
+    Detailed notes, produced by the pat_report -v option, do account for
+    all command-line options, and also show how data is aggregated, and
+    if the table content is limited by thresholds, rank selections, etc.
+    
+    An imbalance metric in a line is based on values in main threads
+    across multiple ranks, or on values across all threads, as applicable.
+    
+    An imbalance percent in a line is relative to the maximum value
+    for that line across ranks or threads, as applicable.
+    
+Experiment:  samp_cs_time
+
+Sampling interval:  10000 microsecs
+
+Original path to data file:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/SpMV_csr_o_profile+pat+37077-8677157s/xf-files   (RTS)
+
+Original program:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/SpMV_csr_o_profile
+
+Instrumented with:  pat_build SpMV_csr_o_profile
+
+  Option file "apa" contained:
+    -Drtenv=PAT_RT_PERFCTR=default_samp
+    -Drtenv=PAT_RT_EXPERIMENT=samp_cs_time
+    -Drtenv=PAT_RT_SAMPLING_MODE=3
+    -g upc
+    -g caf
+    -g mpi
+    -g shmem
+    -g syscall
+    -g io
+
+Instrumented program:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/./SpMV_csr_o_profile+pat
+
+Program invocation:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/./SpMV_csr_o_profile+pat fl_metis 100000 798 00.csv
+
+Exit Status:  0 for 1 PE
+
+Thread start functions and creator functions:
+     1 thread:  main
+   127 threads:  gomp_thread_start <- gomp_team_start
+
+Memory pagesize:  4 KiB
+
+Memory hugepagesize:  Not Available
+
+Programming environment:  GNU
+
+Runtime environment variables:
+  CRAYPAT_LD_LIBRARY_PATH=/opt/cray/pe/gcc-libs:/opt/cray/gcc-libs:/opt/cray/pe/perftools/22.12.0/lib64
+  CRAYPAT_OPTS_EXECUTABLE=libexec64/opts
+  CRAYPAT_ROOT=/opt/cray/pe/perftools/22.12.0
+  CRAYPE_VERSION=2.7.19
+  CRAY_BINUTILS_VERSION=/opt/cray/pe/cce/15.0.0
+  CRAY_CC_VERSION=15.0.0
+  CRAY_DSMML_VERSION=0.2.2
+  CRAY_FTN_VERSION=15.0.0
+  CRAY_LIBSCI_VERSION=22.12.1.1
+  CRAY_MPICH_VERSION=8.1.23
+  CRAY_PERFTOOLS_VERSION=22.12.0
+  LIBSCI_VERSION=22.12.1.1
+  LMOD_FAMILY_COMPILER_VERSION=15.0.0
+  LMOD_FAMILY_CRAYPE_CPU_VERSION=false
+  LMOD_FAMILY_CRAYPE_NETWORK_VERSION=false
+  LMOD_FAMILY_CRAYPE_VERSION=2.7.19
+  LMOD_FAMILY_MPI_VERSION=8.1.23
+  LMOD_FAMILY_PRGENV_VERSION=8.3.3
+  LMOD_FAMILY_XTHI_VERSION=1.3
+  LMOD_VERSION=8.7.19
+  MPICH_DIR=/opt/cray/pe/mpich/8.1.23/ofi/crayclang/10.0
+  OMP_NUM_THREADS=128
+  OMP_PLACES=cores
+  OMP_PROC_BIND=close
+  OMP_SCHEDULE=static
+  PAT_BUILD_PAPI_LIBDIR=/opt/cray/pe/papi/6.0.0.17/lib64
+  PAT_RT_EXPERIMENT=samp_cs_time
+  PAT_RT_PERFCTR=default_samp
+  PAT_RT_PERFCTR_DISABLE_COMPONENTS=nvml,cuda
+  PAT_RT_SAMPLING_MODE=3
+  PERFTOOLS_VERSION=22.12.0
+  PMI_CONTROL_PORT=29954
+  PMI_JOBID=10399024
+  PMI_LOCAL_RANK=0
+  PMI_LOCAL_SIZE=1
+  PMI_RANK=0
+  PMI_SHARED_SECRET=2355684032767677373
+  PMI_SIZE=1
+  PMI_UNIVERSE_SIZE=1
+
+Report time environment variables:
+    CRAYPAT_ROOT=/opt/cray/pe/perftools/22.12.0
+
+Number of MPI control variables collected:  0
+
+  (To see the list, specify: -s mpi_cvar=show)
+
+Report command line options:
+  -O load_balance -o report/fl_csr_o_metis_128_workload
+
+Operating system:
+  Linux 5.14.21-150400.24.46_12.0.63-cray_shasta_c #1 SMP Fri Mar 3 22:39:37 UTC 2023 (6e164f9)
+
+Hardware performance counter events:
+   CORE_TO_L2_CACHEABLE_REQUEST_ACCESS_STATUS:LS_RD_BLK_C  L2 cache request outcomes. This event does not count accesses to the L2 cache by the L2 prefetcher.:Number of data cache fill requests missing in the L2 (all types).
+   L2_PREFETCH_HIT_L2                                      Number of L2 prefetcher hits in the L2
+   L2_PREFETCH_HIT_L3                                      Number of L2 prefetcher hits in the L3
+   REQUESTS_TO_L2_GROUP1:L2_HW_PF                          TBD:Number of prefetches accepted by L2 pipeline, hit or miss.
+   REQUESTS_TO_L2_GROUP1:RD_BLK_X                          TBD:Number of data cache stores
+

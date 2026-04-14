@@ -1,0 +1,57 @@
+#  You can edit this file, if desired, and use it
+#  to reinstrument the program for tracing like this:
+#
+#           pat_build -O result_net/memo/SpMV_coo_r_profile+pat+81762-8605280s/build-options.apa
+#
+#  These suggested trace options are based on data from:
+#
+#    /work/m24oc/m24oc/s1923863/MSC/test/result_net/memo/SpMV_coo_r_profile+pat+81762-8605280s
+
+# ----------------------------------------------------------------------
+
+#	Collect the default PERFCTR group.
+
+  -Drtenv=PAT_RT_PERFCTR=default
+
+#	Alternatively, energy counters may be added to the default
+#	list by commenting out the line above and enabling the
+#	line below. Note that this may significantly increase the
+#	runtime overhead for high trace counts. The parentheses
+#	in the syntax below denote counters that are not available
+#	on all platforms.
+
+#  -Drtenv=PAT_RT_PERFCTR=default,(PM_ENERGY:NODE),(PM_ENERGY:ACC)
+
+# ----------------------------------------------------------------------
+
+#	Libraries to trace.
+
+  -g mpi
+
+# ----------------------------------------------------------------------
+
+
+#	User-defined functions to trace, sorted by % of samples.
+
+#	The way these functions are filtered can be controlled with
+#	pat_report options (values used for this file are shown):
+#
+#	-s apa_max_count=200	No more than 200 functions are listed.
+#	-s apa_min_size=800	Commented out if text size < 800 bytes.
+#	-s apa_min_pct=1	Commented out if it had < 1% of samples.
+#	-s apa_max_cum_pct=90	Commented out after cumulative 90%.
+
+#	Local functions are listed for completeness, but cannot be traced.
+
+  -w  # Enable tracing of user-defined functions.
+      # Note: -u should NOT be specified as an additional option.
+
+# 76.83% 486 bytes  local    Morpheus::Impl::multiply<>
+#         -T _ZN8Morpheus4Impl8multiplyINS_13CustomBackendIN6Kokkos6OpenMPEEENS_9CooMatrixIdJS5_EEENS_11DenseVectorIdJS5_EEEEEvRKT0_RKT1_RSD_bPNSt9enable_ifIXaaaaaaaa32is_coo_matrix_format_container_vISA_E34is_dense_vector_format_container_vISD_E20has_custom_backend_vIT_E28has_openmp_execution_space_vISI_E12has_access_vISI_SA_SD_EEvE4typeE._omp_fn.0
+
+
+# ----------------------------------------------------------------------
+
+-o SpMV_coo_r_profile+apa # New instrumented program.
+
+-U /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/SpMV_coo_r_profile # Original program.

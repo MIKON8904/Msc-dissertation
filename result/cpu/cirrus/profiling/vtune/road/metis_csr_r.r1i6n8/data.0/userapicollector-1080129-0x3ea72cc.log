@@ -1,0 +1,374 @@
+
+1080129 : 0x3829e603eb8372 : 1 : spill_jit_data :  Jit agent is not initialized
+1080129 : 0x3829e603ed1b4e : 2 : ittapi_config_mask_get :  --itt-config mask to be applied: 39
+1080129 : 0x3829e603ed3404 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_domain_create
+1080129 : 0x3829e603ed3e1e : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_string_handle_create
+1080129 : 0x3829e603ed45a6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_create
+1080129 : 0x3829e603ed4e15 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_create_typed
+1080129 : 0x3829e603edc06c : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_pause
+1080129 : 0x3829e603edc897 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_resume
+1080129 : 0x3829e603edce85 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thread_set_name
+1080129 : 0x3829e603edd451 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thread_ignore
+1080129 : 0x3829e603ee6ce8 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thr_name_set
+1080129 : 0x3829e603ee75f1 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thr_ignore
+1080129 : 0x3829e603ee8295 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_enable_attach
+1080129 : 0x3829e603ee8a15 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_detach
+1080129 : 0x3829e603ee8f1f : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_create
+
+1080129 : 0x3829e603ee94ee : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_rename
+
+1080129 : 0x3829e603ee99bf : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_destroy
+
+1080129 : 0x3829e603eef1a7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_prepare
+
+1080129 : 0x3829e603eef92a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_cancel
+
+1080129 : 0x3829e603eefdb6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_acquired
+
+1080129 : 0x3829e603ef7252 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_releasing
+
+1080129 : 0x3829e603ef81c3 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_push
+1080129 : 0x3829e603ef9ab7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_pop
+1080129 : 0x3829e603efa286 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_mark_range
+1080129 : 0x3829e603efa949 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_clear_range
+1080129 : 0x3829e603efade7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_prepare
+
+1080129 : 0x3829e603efb297 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_cancel
+
+1080129 : 0x3829e603efb71d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_acquired
+
+1080129 : 0x3829e603efbbbb : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_releasing
+
+1080129 : 0x3829e603efc093 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_begin
+
+1080129 : 0x3829e603efd519 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_end
+
+1080129 : 0x3829e603efd9ea : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_begin
+
+1080129 : 0x3829e603efe32f : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_end
+
+1080129 : 0x3829e603efe7e3 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_acquire
+
+1080129 : 0x3829e603efecf6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_release
+
+1080129 : 0x3829e603eff1c2 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_record_allocation
+
+1080129 : 0x3829e603eff65d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_record_deallocation
+
+1080129 : 0x3829e603effb07 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_induction_uses
+
+1080129 : 0x3829e603efff9b : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_reduction_uses
+
+1080129 : 0x3829e603f0044d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_observe_uses
+
+1080129 : 0x3829e603f0251d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_clear_uses
+
+1080129 : 0x3829e603f02a3a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_beginA
+
+1080129 : 0x3829e603f02ef0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_beginAL
+
+1080129 : 0x3829e603f03379 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_beginA
+
+1080129 : 0x3829e603f03828 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_beginAL
+
+1080129 : 0x3829e603f03cce : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_iteration_taskA
+
+1080129 : 0x3829e603f041a0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_iteration_taskAL
+
+1080129 : 0x3829e603f0462b : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_end_2
+
+1080129 : 0x3829e603f04ac4 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_end_2
+
+1080129 : 0x3829e603f04f84 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_acquire_2
+
+1080129 : 0x3829e603f0649d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_release_2
+
+1080129 : 0x3829e603f0695e : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_aggregate_task
+
+1080129 : 0x3829e603f06e22 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_disable_push
+
+1080129 : 0x3829e603f072ce : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_disable_pop
+
+1080129 : 0x3829e603f07907 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_function_create
+1080129 : 0x3829e603f07f4b : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_allocate_begin
+1080129 : 0x3829e603f08510 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_allocate_end
+1080129 : 0x3829e603f08b23 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_free_begin
+1080129 : 0x3829e603f090d4 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_free_end
+1080129 : 0x3829e603f096b0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_reallocate_begin
+1080129 : 0x3829e603f0b9cc : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_reallocate_end
+1080129 : 0x3829e603f0c110 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_internal_access_begin
+1080129 : 0x3829e603f0c781 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_internal_access_end
+1080129 : 0x3829e603f0ce6c : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_record_memory_growth_begin
+1080129 : 0x3829e603f0d4bb : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_record_memory_growth_end
+1080129 : 0x3829e603f0dad0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_reset_detection
+1080129 : 0x3829e603f0e174 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_record
+1080129 : 0x3829e603f0e7f0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_create
+1080129 : 0x3829e603f0ee18 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_destroy
+1080129 : 0x3829e603f0f44c : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_get_timestamp
+1080129 : 0x3829e603f10a7e : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_region_begin
+1080129 : 0x3829e603f11183 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_region_end
+1080129 : 0x3829e603f11760 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_begin_v3
+1080129 : 0x3829e603f11d71 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_end_v3
+1080129 : 0x3829e603f12361 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_submit_v3
+1080129 : 0x3829e603f129ff : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_group
+1080129 : 0x3829e603f1303c : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_begin
+1080129 : 0x3829e603f1362f : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_begin_fn
+1080129 : 0x3829e603f13ba6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_end
+1080129 : 0x3829e603f14230 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_inc_v3
+1080129 : 0x3829e603f156d2 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_inc_delta_v3
+1080129 : 0x3829e603f15d67 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_dec_v3
+1080129 : 0x3829e603f1646f : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_dec_delta_v3
+1080129 : 0x3829e603f16b70 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_marker
+1080129 : 0x3829e603f181b6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_metadata_add
+1080129 : 0x3829e603f18868 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_metadata_str_add
+1080129 : 0x3829e603f18e9f : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add_to_current
+1080129 : 0x3829e603f1950c : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add
+1080129 : 0x3829e603f19ab1 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_event_create
+1080129 : 0x3829e603f1a07f : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_event_start
+1080129 : 0x3829e603f1b465 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_event_end
+1080129 : 0x3829e603f1b92f : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_set_name
+
+1080129 : 0x3829e603f1be3d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_name
+
+1080129 : 0x3829e603f1c309 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_prepare
+
+1080129 : 0x3829e603f1c791 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_cancel
+
+1080129 : 0x3829e603f1cc35 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_acquired
+
+1080129 : 0x3829e603f1d0b7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_releasing
+
+1080129 : 0x3829e603f1d6e9 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_memory_read
+1080129 : 0x3829e603f1dd29 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_memory_write
+1080129 : 0x3829e603f1e39d : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_memory_update
+1080129 : 0x3829e603f1fc84 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_state_get
+1080129 : 0x3829e603f202e7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_state_set
+1080129 : 0x3829e603f20946 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_obj_mode_set
+1080129 : 0x3829e603f20f57 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_thr_mode_set
+1080129 : 0x3829e603f214f7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_create
+1080129 : 0x3829e603f21b24 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_begin
+1080129 : 0x3829e603f220e7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_end
+1080129 : 0x3829e603f2276f : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_destroy
+1080129 : 0x3829e603f22d28 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_inc
+1080129 : 0x3829e603f23320 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_inc_delta
+1080129 : 0x3829e603f24600 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_dec
+1080129 : 0x3829e603f24c68 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_dec_delta
+1080129 : 0x3829e603f25209 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_set_value
+1080129 : 0x3829e603f25807 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_set_value_ex
+1080129 : 0x3829e603f25dff : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_create
+1080129 : 0x3829e603f26417 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark
+1080129 : 0x3829e603f26abc : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_off
+1080129 : 0x3829e603f270c9 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_global
+1080129 : 0x3829e603f276d2 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_global_off
+1080129 : 0x3829e603f27be8 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_caller_create
+
+1080129 : 0x3829e603f28daa : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_caller_destroy
+
+1080129 : 0x3829e603f2927a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_callee_enter
+
+1080129 : 0x3829e603f2971f : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_callee_leave
+
+1080129 : 0x3829e603f29d77 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_clock_domain_create
+1080129 : 0x3829e603f2a3e4 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_clock_domain_reset
+1080129 : 0x3829e603f2a9ef : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_create_ex
+1080129 : 0x3829e603f2b01c : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_destroy_ex
+1080129 : 0x3829e603f2b665 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_begin_ex
+1080129 : 0x3829e603f2bcad : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_begin_fn_ex
+1080129 : 0x3829e603f2c29f : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_end_ex
+1080129 : 0x3829e603f2da0d : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_begin_overlapped
+1080129 : 0x3829e603f2e0d2 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_begin_overlapped_ex
+1080129 : 0x3829e603f2e76e : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_end_overlapped
+1080129 : 0x3829e603f2ed6a : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_end_overlapped_ex
+1080129 : 0x3829e603f2f31c : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_marker_ex
+1080129 : 0x3829e603f2f9e3 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_metadata_add_with_scope
+1080129 : 0x3829e603f3001b : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_metadata_str_add_with_scope
+1080129 : 0x3829e603f3064a : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add_to_current_ex
+1080129 : 0x3829e603f30c49 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add_ex
+1080129 : 0x3829e603f31274 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_track_group_create
+1080129 : 0x3829e603f32563 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_track_create
+1080129 : 0x3829e603f32b45 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_set_track
+1080129 : 0x3829e603f33143 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_api_version
+1080129 : 0x3829e603f33707 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_av_save
+1080129 : 0x3829e603f33ca4 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_module_load
+1080129 : 0x3829e60413e3ba : 2 : ittapi_config_mask_get :  --itt-config mask to be applied: 39
+1080129 : 0x3829e60413f3f5 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_domain_create
+1080129 : 0x3829e60413fa58 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_string_handle_create
+1080129 : 0x3829e60414005c : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_pause
+1080129 : 0x3829e604140629 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_resume
+1080129 : 0x3829e604142b90 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thread_set_name
+1080129 : 0x3829e604143145 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thread_ignore
+1080129 : 0x3829e604143641 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thr_name_set
+1080129 : 0x3829e604143b91 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_thr_ignore
+1080129 : 0x3829e604144476 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_enable_attach
+1080129 : 0x3829e604144a0a : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_detach
+1080129 : 0x3829e604144e70 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_create
+
+1080129 : 0x3829e6041452f6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_rename
+
+1080129 : 0x3829e604145717 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_destroy
+
+1080129 : 0x3829e604145b21 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_prepare
+
+1080129 : 0x3829e604147829 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_cancel
+
+1080129 : 0x3829e604147c41 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_acquired
+
+1080129 : 0x3829e60414804a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_releasing
+
+1080129 : 0x3829e604148659 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_push
+1080129 : 0x3829e604148c7a : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_pop
+1080129 : 0x3829e604149272 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_mark_range
+1080129 : 0x3829e6041497ff : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_suppress_clear_range
+1080129 : 0x3829e604149be8 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_prepare
+
+1080129 : 0x3829e604149fe5 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_cancel
+
+1080129 : 0x3829e60414a3a7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_acquired
+
+1080129 : 0x3829e60414b6f8 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_releasing
+
+1080129 : 0x3829e60414bb38 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_begin
+
+1080129 : 0x3829e60414bf68 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_end
+
+1080129 : 0x3829e60414c330 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_begin
+
+1080129 : 0x3829e60414c70a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_end
+
+1080129 : 0x3829e60414caf3 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_acquire
+
+1080129 : 0x3829e60414cf17 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_release
+
+1080129 : 0x3829e60414d33b : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_record_allocation
+
+1080129 : 0x3829e60414d703 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_record_deallocation
+
+1080129 : 0x3829e60414dac9 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_induction_uses
+
+1080129 : 0x3829e60414ea56 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_reduction_uses
+
+1080129 : 0x3829e60414ee6a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_observe_uses
+
+1080129 : 0x3829e60414f257 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_clear_uses
+
+1080129 : 0x3829e60414f65d : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_beginA
+
+1080129 : 0x3829e60414fa2f : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_beginAL
+
+1080129 : 0x3829e60414fe43 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_beginA
+
+1080129 : 0x3829e60415022c : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_beginAL
+
+1080129 : 0x3829e604150612 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_iteration_taskA
+
+1080129 : 0x3829e604150a1a : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_iteration_taskAL
+
+1080129 : 0x3829e604150de3 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_site_end_2
+
+1080129 : 0x3829e604152617 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_task_end_2
+
+1080129 : 0x3829e604152a26 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_acquire_2
+
+1080129 : 0x3829e604152de2 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_lock_release_2
+
+1080129 : 0x3829e6041531aa : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_aggregate_task
+
+1080129 : 0x3829e604153583 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_disable_push
+
+1080129 : 0x3829e60415394c : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_model_disable_pop
+
+1080129 : 0x3829e604153e52 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_function_create
+1080129 : 0x3829e604154381 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_allocate_begin
+1080129 : 0x3829e604154891 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_allocate_end
+1080129 : 0x3829e604154d6f : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_free_begin
+1080129 : 0x3829e604155ebc : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_free_end
+1080129 : 0x3829e6041563c8 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_reallocate_begin
+1080129 : 0x3829e604156874 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_heap_reallocate_end
+1080129 : 0x3829e604156e23 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_internal_access_begin
+1080129 : 0x3829e604157370 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_internal_access_end
+1080129 : 0x3829e604157966 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_record_memory_growth_begin
+1080129 : 0x3829e604157eb0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_record_memory_growth_end
+1080129 : 0x3829e6041583de : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_reset_detection
+1080129 : 0x3829e60415897e : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_heap_record
+1080129 : 0x3829e604158ecc : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_create
+1080129 : 0x3829e604159f9a : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_destroy
+1080129 : 0x3829e60415a4cf : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_get_timestamp
+1080129 : 0x3829e60415aa12 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_region_begin
+1080129 : 0x3829e60415afa1 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_region_end
+1080129 : 0x3829e60415b48b : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_begin_v3
+1080129 : 0x3829e60415b976 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_end_v3
+1080129 : 0x3829e60415be8b : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_submit_v3
+1080129 : 0x3829e60415c426 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_group
+1080129 : 0x3829e60415c9a1 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_begin
+1080129 : 0x3829e60415ce9c : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_begin_fn
+1080129 : 0x3829e60415e6ac : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_end
+1080129 : 0x3829e60415ec83 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_inc_v3
+1080129 : 0x3829e60415f208 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_inc_delta_v3
+1080129 : 0x3829e60415f7cf : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_marker
+1080129 : 0x3829e60415fce6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_metadata_add
+1080129 : 0x3829e604160258 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_metadata_str_add
+1080129 : 0x3829e6041607b9 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add_to_current
+1080129 : 0x3829e604160d21 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add
+1080129 : 0x3829e604161199 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_event_create
+1080129 : 0x3829e60416167c : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_event_start
+1080129 : 0x3829e604162723 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_event_end
+1080129 : 0x3829e604162b2c : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_sync_set_name
+
+1080129 : 0x3829e604162f47 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_name
+
+1080129 : 0x3829e60416333f : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_prepare
+
+1080129 : 0x3829e604163712 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_cancel
+
+1080129 : 0x3829e604163aec : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_acquired
+
+1080129 : 0x3829e604163ec0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_notify_sync_releasing
+
+1080129 : 0x3829e6041643fe : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_memory_read
+1080129 : 0x3829e604164951 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_memory_write
+1080129 : 0x3829e604164e89 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_memory_update
+1080129 : 0x3829e604169889 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_state_get
+1080129 : 0x3829e604169da0 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_state_set
+1080129 : 0x3829e60416a300 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_obj_mode_set
+1080129 : 0x3829e60416a807 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_thr_mode_set
+1080129 : 0x3829e60416ac59 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_create
+1080129 : 0x3829e60416b156 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_begin
+1080129 : 0x3829e60416b5f8 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_frame_end
+1080129 : 0x3829e60416baa5 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_create
+1080129 : 0x3829e60416bfd7 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_counter_destroy
+1080129 : 0x3829e60416c49b : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_inc
+1080129 : 0x3829e60416db4f : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_counter_inc_delta
+1080129 : 0x3829e60416e06d : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_create
+1080129 : 0x3829e60416e565 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark
+1080129 : 0x3829e60416ea9c : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_off
+1080129 : 0x3829e60416ef8d : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_global
+1080129 : 0x3829e60416f44b : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_mark_global_off
+1080129 : 0x3829e60416f889 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_caller_create
+
+1080129 : 0x3829e60416fc92 : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_caller_destroy
+
+1080129 : 0x3829e60417004b : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_callee_enter
+
+1080129 : 0x3829e6041703fe : 2 : ittapi_config_apply_per_lib :  ITTAPI function NOT instrumented (not matched by --itt-config option): __itt_stack_callee_leave
+
+1080129 : 0x3829e6041714c5 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_clock_domain_create
+1080129 : 0x3829e604171a12 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_clock_domain_reset
+1080129 : 0x3829e604171f15 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_create_ex
+1080129 : 0x3829e6041723eb : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_id_destroy_ex
+1080129 : 0x3829e604172907 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_begin_ex
+1080129 : 0x3829e604172e15 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_begin_fn_ex
+1080129 : 0x3829e60417331d : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_end_ex
+1080129 : 0x3829e6041737f6 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_begin_overlapped
+1080129 : 0x3829e604173d44 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_begin_overlapped_ex
+1080129 : 0x3829e604174207 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_task_end_overlapped
+1080129 : 0x3829e6041751ba : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_task_end_overlapped_ex
+1080129 : 0x3829e604175684 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_marker_ex
+1080129 : 0x3829e604175baa : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_metadata_add_with_scope
+1080129 : 0x3829e6041760fc : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_metadata_str_add_with_scope
+1080129 : 0x3829e604176617 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add_to_current_ex
+1080129 : 0x3829e604176b0e : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_relation_add_ex
+1080129 : 0x3829e60417702b : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_track_group_create
+1080129 : 0x3829e6041774ce : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_track_create
+1080129 : 0x3829e604177980 : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_set_track
+1080129 : 0x3829e604177e64 : 2 : ittapi_config_apply_per_lib :  ITTAPI function instrumented: __itt_api_version
+1080129 : 0x3829e604178def : 2 : ittapi_config_apply_per_lib :  ITTAPI function not implemented: __itt_av_save

@@ -1,0 +1,17 @@
+
+ Performance counter stats for './test_program metis_test 10 result_metis/metis-result-8task-1.csv':
+
+         5,033,550      branch-misses                                                 (71.96%)
+     4,010,920,750      L1-dcache-loads                                               (71.15%)
+        44,000,539      L1-dcache-load-misses     #    1.10% of all L1-dcache accesses  (70.45%)
+        76,614,232      L1-icache-loads                                               (71.72%)
+           237,186      L1-icache-load-misses     #    0.31% of all L1-icache accesses  (72.07%)
+        87,214,398      cache-references                                              (71.79%)
+         4,638,219      cache-misses              #    5.318 % of all cache refs      (71.60%)
+
+       0.735636902 seconds time elapsed
+
+       2.226222000 seconds user
+       0.092091000 seconds sys
+
+

@@ -1,0 +1,70 @@
+Using CPUID GenuineIntel-6-4F-1
+Compression enabled, disabling build id collection at the end of the session.
+nr_cblocks: 0
+affinity: SYS
+mmap flush: 1
+comp level: 1
+Problems creating module maps, continuing anyway...
+WARNING: Kernel address maps (/proc/{kallsyms,modules}) are restricted,
+check /proc/sys/kernel/kptr_restrict and /proc/sys/kernel/perf_event_paranoid.
+
+Samples in kernel functions may not be resolved if a suitable vmlinux
+file is not found in the buildid cache or in the vmlinux path.
+
+Samples in kernel modules won't be resolved at all.
+
+If some relocation was applied (e.g. kexec) symbols may be misresolved
+even with a suitable vmlinux or kallsyms file.
+
+mmap size 528384B
+thread 0 monitor: 0-71 allowed: any
+Couldn't record kernel reference relocation symbol
+Symbol resolution may be skewed if relocation was used (e.g. kexec).
+Check /proc/kallsyms permission or run as root.
+couldn't open /proc/1/task/1/maps
+couldn't open /proc/1075103/task/1075103/maps
+couldn't open /proc/1078336/task/1078336/maps
+couldn't open /proc/1078340/task/1078340/maps
+couldn't open /proc/1078390/task/1078390/maps
+couldn't open /proc/1078430/task/1078430/maps
+couldn't open /proc/1739/task/1739/maps
+couldn't open /proc/1801/task/1801/maps
+couldn't open /proc/18090/task/18090/maps
+couldn't open /proc/2334/task/2334/maps
+couldn't open /proc/2349/task/2349/maps
+couldn't open /proc/2366/task/2366/maps
+couldn't open /proc/2370/task/2370/maps
+couldn't open /proc/2387/task/2387/maps
+couldn't open /proc/2471/task/2471/maps
+couldn't open /proc/2578/task/2578/maps
+couldn't open /proc/2866/task/2866/maps
+couldn't open /proc/2869/task/2869/maps
+couldn't open /proc/2875/task/2875/maps
+couldn't open /proc/2882/task/2882/maps
+couldn't open /proc/2889/task/2889/maps
+couldn't open /proc/2900/task/2900/maps
+couldn't open /proc/2903/task/2903/maps
+couldn't open /proc/2914/task/2914/maps
+couldn't open /proc/3179/task/3179/maps
+couldn't open /proc/3193/task/3193/maps
+couldn't open /proc/3270980/task/3270980/maps
+couldn't open /proc/3306/task/3306/maps
+couldn't open /proc/3311/task/3311/maps
+couldn't open /proc/3315/task/3315/maps
+couldn't open /proc/3375/task/3375/maps
+couldn't open /proc/3386/task/3386/maps
+couldn't open /proc/3387/task/3387/maps
+couldn't open /proc/3388/task/3388/maps
+couldn't open /proc/3389/task/3389/maps
+couldn't open /proc/3576/task/3576/maps
+couldn't open /proc/4453/task/4453/maps
+couldn't open /proc/4459/task/4459/maps
+couldn't open /proc/4477/task/4477/maps
+couldn't open /proc/4478/task/4478/maps
+couldn't open /proc/4479/task/4479/maps
+couldn't open /proc/7089/task/7089/maps
+cmd_pipe: /dev/shm/s1923863_7516907/amplxe-tmp-s1923863/perf-pipe-1078539-33197860916597748
+
+1078623:perf-sync:ready:SYS=15808421861248396
+[ perf record: Woken up 1 times to write data ]
+[ perf record: Captured and wrote 0.335 MB /dev/shm/s1923863_7516907/amplxe-tmp-s1923863/amplxe-res-1078539-33197858597884001/data.0/temp.dryrun.perf, compressed (original 0.012 MB, ratio is 5.857) ]

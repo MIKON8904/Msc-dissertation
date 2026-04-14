@@ -1,0 +1,16 @@
+Matrix,O_COO_Time,R_COO_Time,O_CSR_Time,R_CSR_Time,O_DIA_Time,R_DIA_Time,Size,Iter
+kineticBatchReactor_4,na,na,na,na,3.16927,3.92555,7105,1000
+California,na,na,na,na,5.4714,3.56965,9664,1000
+rajat01,na,na,na,na,3.21596,3.34961,6833,1000
+whitaker3,na,na,na,na,2.59244,0.125054,9800,1000
+airfoil1_dual,na,na,na,na,0.357877,0.161161,8034,1000
+graham1,na,na,na,na,5.55849,1.9834,9035,1000
+delaunay_n13,na,na,na,na,4.04506,0.34272,8192,1000
+3elt_dual,na,na,na,na,0.530151,0.158287,9000,1000
+kineticBatchReactor_5,na,na,na,na,3.68677,4.82015,7641,1000
+rail_5177,na,na,na,na,1.77612,0.0779764,5177,1000
+kineticBatchReactor_6,na,na,na,na,3.80239,4.70912,7773,1000
+commanche_dual,na,na,na,na,3.18169,0.125301,7920,1000
+lowThrust_3,na,na,na,na,3.07439,4.03789,7064,1000
+windtunnel_evap2d,na,na,na,na,0.325894,0.389615,8256,1000
+eurqsa,na,na,na,na,3.08932,0.680277,7245,1000

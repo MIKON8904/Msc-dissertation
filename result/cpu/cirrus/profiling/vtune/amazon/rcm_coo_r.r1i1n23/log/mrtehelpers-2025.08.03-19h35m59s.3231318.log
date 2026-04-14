@@ -1,0 +1,5 @@
+210 [22708778309376] INFO mrtehelpers.mrteenv <> - Product libs directory: /mnt/lustre/e1000/home/y07/shared/cirrus-software/intel/vtune_profiler_2020.3.0.612611/lib64
+226 [22708778309376] INFO mrtehelpers.mrteenv <> - File mask: amplxe_samplingmrte_clrprof*
+353 [22708778309376] INFO mrtehelpers.mrteenv <> - File name: libamplxe_samplingmrte_clrprof_1.0.so
+353 [22708778309376] INFO mrtehelpers.mrteenv <> - File mask: amplxe_samplingmrte_clrprof*
+478 [22708778309376] INFO mrtehelpers.mrteenv <> - File name: libamplxe_samplingmrte_clrprof_1.0.so

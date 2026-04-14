@@ -1,0 +1,433 @@
+CrayPat/X:  Version 22.12.0 Revision 8379d561d  11/09/22 20:11:43
+
+Number of PEs (MPI ranks):    1
+                           
+Numbers of PEs per Node:      1
+                           
+Numbers of Threads per PE:    8
+                           
+Number of Cores per Socket:  64
+
+Execution start time:  Sun Aug  3 18:02:38 2025
+
+System name and speed:  nid001380  1.999 GHz (nominal)
+
+AMD   Rome                 CPU  Family: 23  Model: 49  Stepping:  0
+
+Core Performance Boost:  8 PEs have CPB capability
+
+
+Current path to data file:
+  /work/m24oc/m24oc/s1923863/MSC/test/result_net/memo/SpMV_coo_o_profile+pat+81832-8605280s   (RTS)
+
+
+Notes for table 1:
+
+  This table shows functions that have significant exclusive sample
+    hits, averaged across ranks.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O samp_profile ...
+
+Table 1:  Profile by Function
+
+  Samp% |    Samp |  Imb. |  Imb. | Group
+        |         |  Samp | Samp% |  Function
+        |         |       |       |   Thread=HIDE
+       
+ 100.0% | 3,057.0 |    -- |    -- | Total
+|-------------------------------------------------------------
+|  72.9% | 2,229.0 |    -- |    -- | USER
+||------------------------------------------------------------
+||  72.4% | 2,213.0 | 292.5 | 11.4% | Morpheus::Impl::multiply<>
+||============================================================
+|  27.0% |   825.0 |    -- |    -- | ETC
+||------------------------------------------------------------
+||  24.3% |   743.0 | 458.6 | 66.9% | gomp_team_barrier_wait_end
+||   1.4% |    43.0 |    -- |    -- | GOMP_parallel
+|=============================================================
+
+Notes for table 2:
+
+  This table shows functions that have the most significant exclusive
+    time, taking the maximum time across ranks and threads.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O profile_max ...
+
+Table 2:  Profile of maximum function times
+
+  Samp% |    Samp |  Imb. |  Imb. | Function
+        |         |  Samp | Samp% |  Thread=HIDE
+|-------------------------------------------------------------
+| 100.0% | 2,920.0 | 292.5 | 11.4% | Morpheus::Impl::multiply<>
+|  26.8% |   784.0 | 458.6 | 66.9% | gomp_team_barrier_wait_end
+|   3.1% |    90.0 |  14.4 | 18.7% | gomp_barrier_wait_end
+|   1.5% |    43.0 |    -- |    -- | GOMP_parallel
+|=============================================================
+
+Notes for table 3:
+
+  This table shows functions that have the most significant exclusive
+    time, taking for each thread the average time across ranks.
+    The imbalance percentage is relative to the team observed to
+    participate in execution.
+    Use -s th=ALL to see individual thread values.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O profile_th_pe ...
+
+Table 3:  Profile by Function Group and Function
+
+  Samp% |    Samp |  Imb. |  Imb. | Team | Group
+        |         |  Samp | Samp% | Size |  Function
+        |         |       |       |      |   Thread=HIDE
+        |         |       |       |      |    PE=HIDE
+       
+ 100.0% | 3,057.0 |    -- |    -- |   -- | Total
+|--------------------------------------------------------------------
+|  72.9% | 2,229.0 |    -- |    -- |   -- | USER
+||-------------------------------------------------------------------
+||  72.4% | 2,213.0 | 292.5 | 11.4% |    8 | Morpheus::Impl::multiply<>
+||===================================================================
+|  27.0% |   825.0 |    -- |    -- |   -- | ETC
+||-------------------------------------------------------------------
+||  24.3% |   743.0 | 458.6 | 66.9% |    8 | gomp_team_barrier_wait_end
+||   1.4% |    43.0 |    -- |    -- |    1 | GOMP_parallel
+|====================================================================
+
+Notes for table 4:
+
+  This table shows functions, and line numbers within functions, that
+    have significant exclusive sample hits, averaged across ranks.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O samp_profile+src ...
+
+Table 4:  Profile by Group, Function, and Line
+
+  Samp% |    Samp |  Imb. |  Imb. | Group
+        |         |  Samp | Samp% |  Function
+        |         |       |       |   Source
+        |         |       |       |    Line
+        |         |       |       |     Thread=HIDE
+       
+ 100.0% | 3,057.0 |    -- |    -- | Total
+|-----------------------------------------------------------------------------
+|  72.9% | 2,229.0 |    -- |    -- | USER
+||----------------------------------------------------------------------------
+||  72.4% | 2,213.0 |    -- |    -- | Morpheus::Impl::multiply<>
+3|        |         |       |       |  impl/Coo/OpenMP/Morpheus_Multiply_Impl.hpp
+||||--------------------------------------------------------------------------
+4|||  17.6% |   539.0 |  81.5 | 13.3% | line.100
+4|||  54.8% | 1,674.0 | 228.6 | 11.7% | line.101
+||||==========================================================================
+||============================================================================
+|  27.0% |   825.0 |    -- |    -- | ETC
+||----------------------------------------------------------------------------
+||  24.3% |   743.0 |    -- |    -- | gomp_team_barrier_wait_end
+3|        |         |       |       |  libgomp/config/linux/wait.h
+||||--------------------------------------------------------------------------
+4|||  23.0% |   702.0 | 435.6 | 67.4% | line.56
+4|||   1.3% |    41.0 |  24.4 | 63.3% | line.57
+||||==========================================================================
+||   1.4% |    43.0 |    -- |    -- | GOMP_parallel
+3|        |         |       |       |  ../cpe-gcc-11.2.0-202108140355.9bf1fd589a5c1/libgomp/parallel.c
+4|        |         |       |       |   line.178
+|=============================================================================
+
+Notes for table 5:
+
+  This table shows HW performance counter data for the whole program,
+    averaged across ranks or threads, as applicable.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O hwpc ...
+
+Table 5:  Program HW Performance Counter Data
+
+Thread=HIDE
+
+  
+==============================================================================
+  Total
+------------------------------------------------------------------------------
+  Thread Time                                  30.666953 secs
+  CORE_TO_L2_CACHEABLE_REQUEST_ACCESS_STATUS:
+    LS_RD_BLK_C                               58,435,808 
+  L2_PREFETCH_HIT_L2                         272,701,343 
+  L2_PREFETCH_HIT_L3                       1,088,251,003 
+  REQUESTS_TO_L2_GROUP1:L2_HW_PF           1,363,626,627 
+  REQUESTS_TO_L2_GROUP1:RD_BLK_X              20,037,568 
+  Cache Lines PF from OffCore  0.036G/sec  1,090,925,284 lines
+  Cache Lines PF from Memory   0.087M/sec      2,674,281 lines
+  Cache Lines Requested from 
+    Memory                     0.005M/sec        143,249 lines
+  Write Memory Traffic GBytes  0.082M/sec           0.00 GB
+  Read Memory Traffic GBytes   0.006G/sec           0.18 GB
+  Memory traffic GBytes        0.006G/sec           0.18 GB
+  Memory Traffic / Nominal Peak                     0.0% 
+==============================================================================
+
+Notes for table 6:
+
+  This table show the average time and number of bytes read from each
+    input file, taking the average over the number of ranks that read
+    from the file.  It also shows the number of read operations, and
+    average rates.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O read_stats ...
+
+Table 6:  File Input Stats by Filename
+
+ Avg Read | Avg Read |    Read Rate | Number |    Avg |   Bytes/ | File Name=!x/^/(proc|sys)/
+ Time per |  MiBytes |  MiBytes/sec |     of |  Reads |     Call |  PE=HIDE
+   Reader |      per |              | Reader |    per |          | 
+     Rank |   Reader |              |  Ranks | Reader |          | 
+          |     Rank |              |        |   Rank |          | 
+|-----------------------------------------------------------------------------
+| 0.001765 | 4.547112 | 2,575.987465 |      1 |  583.0 | 8,178.38 | net_rcm/reordered_net25.mtx
+| 0.000790 | 1.927120 | 2,439.704581 |      1 |  247.0 | 8,181.10 | net_rcm/net25.mtx
+| 0.000083 | 0.106930 | 1,284.611529 |      1 |   14.0 | 8,008.86 | net_rcm/reordered_net25_perm.mtx
+| 0.000065 | 0.106927 | 1,638.099089 |      1 |   14.0 | 8,008.64 | net_rcm/reordered_net25_inv_perm.mtx
+|=============================================================================
+
+Notes for table 7:
+
+  This table show the average time and number of bytes written to each
+    output file, taking the average over the number of ranks that
+    wrote to the file.  It also shows the number of write operations,
+    and average rates.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O write_stats ...
+
+Table 7:  File Output Stats by Filename
+
+      Avg |      Avg |  Write Rate | Number |    Avg | Bytes/ | File Name=!x/^/(proc|sys)/
+    Write |    Write | MiBytes/sec |     of | Writes |   Call |  PE=HIDE
+ Time per |  MiBytes |             | Writer |    per |        | 
+   Writer |      per |             |  Ranks | Writer |        | 
+     Rank |   Writer |             |        |   Rank |        | 
+          |     Rank |             |        |        |        | 
+|-----------------------------------------------------------------------------
+| 0.000141 | 0.000144 |    1.018119 |      1 |    1.0 | 151.00 | 00.csv
+| 0.000043 | 0.000889 |   20.698255 |      1 |   49.0 |  19.02 | stdout
+|=============================================================================
+
+Table 8:  Lustre File Information
+
+                            File Path |    Stripe | Stripe | Stripe | OST list
+                                      |      size | offset |  count | 
+------------------------------------------------------------------------------
+                               00.csv | 1,048,576 |      0 |      1 | 11
+                    net_rcm/net25.mtx | 1,048,576 |      0 |      1 | 0
+          net_rcm/reordered_net25.mtx | 1,048,576 |      0 |      1 | 1
+     net_rcm/reordered_net25_perm.mtx | 1,048,576 |      0 |      1 | 2
+ net_rcm/reordered_net25_inv_perm.mtx | 1,048,576 |      0 |      1 | 3
+==============================================================================
+
+Notes for table 9:
+
+  This table shows energy and power usage for the nodes with the
+    maximum, mean, and minimum usage, as well as the sum of usage over
+    all nodes.
+    Energy and power for accelerators is also shown, if applicable.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O program_energy ...
+
+Table 9:  Program energy and power usage (from Cray PM)
+
+   Node |     Node |   Process | Thread=HIDE
+ Energy |    Power |      Time | 
+    (J) |      (W) |           | 
+--------------------------------------------
+  6,776 |  220.619 | 30.713531 | Total
+============================================
+
+Notes for table 10:
+
+  This table shows values shown for HiMem calculated from information
+    in the /proc/self/numa_maps files captured near the end of the
+    program. It is the total size of all pages, including huge pages,
+    that were actually mapped into physical memory from both private
+    and shared memory segments.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O himem ...
+
+Table 10:  Memory High Water Mark by Numa Node
+
+Numanode
+
+  
+===========================================================================
+  numanode.0
+---------------------------------------------------------------------------
+  Process HiMem (MiBytes)         86.8 
+  HiMem Numa Node 0 (MiBytes)     78.5 MiBytes
+  HiMem Numa Node 1 (MiBytes)      0.8 MiBytes
+  HiMem Numa Node 2 (MiBytes)      0.8 MiBytes
+  HiMem Numa Node 3 (MiBytes)      0.8 MiBytes
+  HiMem Numa Node 4 (MiBytes)      3.5 MiBytes
+  HiMem Numa Node 5 (MiBytes)      0.8 MiBytes
+  HiMem Numa Node 6 (MiBytes)      0.8 MiBytes
+  HiMem Numa Node 7 (MiBytes)      0.8 MiBytes
+===========================================================================
+
+Notes for table 11:
+
+  This table shows memory traffic for numa nodes, taking for each numa
+    node the maximum value across nodes. It also shows the balance in
+    memory traffic by showing the top 3 and bottom 3 node values.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O mem_bw ...
+
+Table 11:  Memory Bandwidth by Numanode
+
+   Memory |     Read |    Write |    Thread |  Memory |  Memory | Numanode
+  Traffic |   Memory |   Memory |      Time | Traffic | Traffic |  Thread=HIDE
+   GBytes |  Traffic |  Traffic |           |  GBytes |       / | 
+          |   GBytes |   GBytes |           |   / Sec | Nominal | 
+          |          |          |           |         |    Peak | 
+|-----------------------------------------------------------------------------
+|     2.80 |     2.78 |     0.02 | 30.666953 |    0.09 |    0.0% | numanode.0
+|=============================================================================
+
+Notes for table 12:
+
+  This table shows total wall clock time for the ranks with the
+    maximum, mean, and minimum time, as well as the average across
+    ranks.
+    It also shows maximum memory usage from /proc/self/numa_maps for
+    those ranks, and on average.  The usage is total size of all
+    pages, including huge pages, that were actually mapped into
+    physical memory from both private and shared memory segments.
+  For further explanation, see the "General table notes" below, or 
+    use:  pat_report -v -O program_time ...
+
+Table 12:  Wall Clock Time, Memory High Water Mark
+
+   Process |   Process | Thread
+      Time |     HiMem | 
+           | (MiBytes) | 
+          
+ 30.713531 |      86.8 | Total
+|--------------------------------
+| 30.713531 |      86.8 | thread.0
+|================================
+
+========================  Additional details  ========================
+
+
+
+General table notes:
+
+    The default notes for a table are based on the default definition of
+    the table, and do not account for the effects of command-line options
+    that may modify the content of the table.
+    
+    Detailed notes, produced by the pat_report -v option, do account for
+    all command-line options, and also show how data is aggregated, and
+    if the table content is limited by thresholds, rank selections, etc.
+    
+    An imbalance metric in a line is based on values in main threads
+    across multiple ranks, or on values across all threads, as applicable.
+    
+    An imbalance percent in a line is relative to the maximum value
+    for that line across ranks or threads, as applicable.
+    
+Experiment:  samp_cs_time
+
+Sampling interval:  10000 microsecs
+
+Original path to data file:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/SpMV_coo_o_profile+pat+81832-8605280s/xf-files   (RTS)
+
+Original program:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/SpMV_coo_o_profile
+
+Instrumented with:  pat_build SpMV_coo_o_profile
+
+  Option file "apa" contained:
+    -Drtenv=PAT_RT_PERFCTR=default_samp
+    -Drtenv=PAT_RT_EXPERIMENT=samp_cs_time
+    -Drtenv=PAT_RT_SAMPLING_MODE=3
+    -g upc
+    -g caf
+    -g mpi
+    -g shmem
+    -g syscall
+    -g io
+
+Instrumented program:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/./SpMV_coo_o_profile+pat
+
+Program invocation:
+  /mnt/lustre/a2fs-work4/work/m24oc/m24oc/s1923863/MSC/test/./SpMV_coo_o_profile+pat net_rcm 100000 798 00.csv
+
+Exit Status:  0 for 1 PE
+
+Thread start functions and creator functions:
+     1 thread:  main
+     7 threads:  gomp_thread_start <- gomp_team_start
+
+Memory pagesize:  4 KiB
+
+Memory hugepagesize:  Not Available
+
+Programming environment:  GNU
+
+Runtime environment variables:
+  CRAYPAT_LD_LIBRARY_PATH=/opt/cray/pe/gcc-libs:/opt/cray/gcc-libs:/opt/cray/pe/perftools/22.12.0/lib64
+  CRAYPAT_OPTS_EXECUTABLE=libexec64/opts
+  CRAYPAT_ROOT=/opt/cray/pe/perftools/22.12.0
+  CRAYPE_VERSION=2.7.19
+  CRAY_BINUTILS_VERSION=/opt/cray/pe/cce/15.0.0
+  CRAY_CC_VERSION=15.0.0
+  CRAY_DSMML_VERSION=0.2.2
+  CRAY_FTN_VERSION=15.0.0
+  CRAY_LIBSCI_VERSION=22.12.1.1
+  CRAY_MPICH_VERSION=8.1.23
+  CRAY_PERFTOOLS_VERSION=22.12.0
+  LIBSCI_VERSION=22.12.1.1
+  LMOD_FAMILY_COMPILER_VERSION=15.0.0
+  LMOD_FAMILY_CRAYPE_CPU_VERSION=false
+  LMOD_FAMILY_CRAYPE_NETWORK_VERSION=false
+  LMOD_FAMILY_CRAYPE_VERSION=2.7.19
+  LMOD_FAMILY_MPI_VERSION=8.1.23
+  LMOD_FAMILY_PRGENV_VERSION=8.3.3
+  LMOD_FAMILY_XTHI_VERSION=1.3
+  LMOD_VERSION=8.7.19
+  MPICH_DIR=/opt/cray/pe/mpich/8.1.23/ofi/crayclang/10.0
+  OMP_NUM_THREADS=8
+  OMP_PLACES=cores
+  OMP_PROC_BIND=close
+  OMP_SCHEDULE=static
+  PAT_BUILD_PAPI_LIBDIR=/opt/cray/pe/papi/6.0.0.17/lib64
+  PAT_RT_EXPERIMENT=samp_cs_time
+  PAT_RT_PERFCTR=default_samp
+  PAT_RT_PERFCTR_DISABLE_COMPONENTS=nvml,cuda
+  PAT_RT_SAMPLING_MODE=3
+  PERFTOOLS_VERSION=22.12.0
+  PMI_CONTROL_PORT=22395
+  PMI_JOBID=10407603
+  PMI_LOCAL_RANK=0
+  PMI_LOCAL_SIZE=1
+  PMI_RANK=0
+  PMI_SHARED_SECRET=18172354870316716329
+  PMI_SIZE=1
+  PMI_UNIVERSE_SIZE=1
+
+Report time environment variables:
+    CRAYPAT_ROOT=/opt/cray/pe/perftools/22.12.0
+
+Number of MPI control variables collected:  0
+
+  (To see the list, specify: -s mpi_cvar=show)
+
+Report command line options:  -o result_net/memo/coo_o
+
+Operating system:
+  Linux 5.14.21-150400.24.46_12.0.63-cray_shasta_c #1 SMP Fri Mar 3 22:39:37 UTC 2023 (6e164f9)
+
+Hardware performance counter events:
+   CORE_TO_L2_CACHEABLE_REQUEST_ACCESS_STATUS:LS_RD_BLK_C  L2 cache request outcomes. This event does not count accesses to the L2 cache by the L2 prefetcher.:Number of data cache fill requests missing in the L2 (all types).
+   L2_PREFETCH_HIT_L2                                      Number of L2 prefetcher hits in the L2
+   L2_PREFETCH_HIT_L3                                      Number of L2 prefetcher hits in the L3
+   REQUESTS_TO_L2_GROUP1:L2_HW_PF                          TBD:Number of prefetches accepted by L2 pipeline, hit or miss.
+   REQUESTS_TO_L2_GROUP1:RD_BLK_X                          TBD:Number of data cache stores
+
